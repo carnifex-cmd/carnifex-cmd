@@ -1,56 +1,28 @@
-# 👋 Yo, I’m Shardul Sawant
+# Shardul Sawant
 
-👨‍💻 Fullstack Developer | 🧠 Code Whisperer | ⚡ Speed Optimizer
+Software engineer building full-stack products, backend systems, and AI-powered developer tools.
 
-I architect experiences that load fast, scale well, and quietly impress.  
-By day, I’m engineering fullstack solutions that make systems smoother and faster than you'd expect.  
-By night, I’m building tools I wish already existed, cleaning up legacy code, or chasing pixels until they behave.
+I work mostly with Python, along with React and Node.js when a product needs the full stack. I like software that is boring in the right places: clear APIs, predictable behaviour, and interfaces that do not make people think too hard.
 
----
+Lately, I have been exploring how LLMs behave inside real development workflows, especially evaluation, reliability, and the tooling around coding agents.
 
-## ⚙️ What I Do
+## What I work with
 
-🧠 **Engineer** — I build things that work. Then make them better.  
-🌍 **Collaborate** — Across teams, timezones, and tech stacks.  
-🧪 **Experiment** — From UX polish to backend overhauls.  
-📈 **Optimize** — Turning milliseconds into magic.
+- **Languages:** Python, TypeScript, JavaScript, SQL
+- **Backend:** Django, FastAPI, Node.js, Express, REST APIs
+- **Frontend:** React, Next.js, Vue, Tailwind CSS
+- **Data:** MongoDB, PostgreSQL, Prisma
+- **AI:** LangGraph, MCP, RAG, embeddings, vector search, LangSmith
+- **Tools:** Docker, GitHub Actions, GitLab CI, Azure, AWS, Vercel
 
----
+## Selected projects
 
-## 🛠 Tech That’s My Jam
+- [Adops Analytics](https://github.com/carnifex-cmd/adops-analytics): dashboard for creative delivery, geo-level performance, and system health.
+- [MatchYourCode](https://github.com/carnifex-cmd/matchyourcode): LeetCode practice with spaced repetition, progress tracking, and personalised revision queues.
+- [iCommand](https://github.com/carnifex-cmd/iCommand): local-first command history search for people who live in the terminal.
 
-**Languages:** JavaScript, TypeScript, Python  
-**Frontend:** React, Next, Vue  
-**Backend:** Node.js, Express, Fast API, PostgreSQL, MongoDB      
-**Infra & Tooling:** GitLab/Github CI/CD, Docker, Webpack, AWS, SSR       
-**Philosophy:** Ship fast. Debug smart. Sleep occasionally.
+## Elsewhere
 
----
-
-## 🚀 Stuff I’ve Built
-
-🔧 Built an ad testing system that sliced QA effort by 40%  
-🎯 Integrated APIs like Transunion, Liveramp & Pulsepoint for user identity  
-⚡ Boosted ad render speed by 400ms with debounce wizardry  
-🌐 Migrated Medscape to SSR – earned SEO points and speed wins  
-🧩 Refactored spaghetti, mentored devs, and brought structure to frontend jungle
-
----
-
-## 🎧 Life Outside Dev
-
-Outside the world of commits and console logs, I love getting lost in music and heading out on long drives — it’s my way of resetting.  
-And when I’m in the mood for a bit of digital mischief, you’ll find me blowing off steam in GTA (yes, the traffic rules are optional).
-
----
-
-## 📬 Let’s Talk
-
-🌐 [Website](https://personal-website-psi-sepia.vercel.app/)  
-💼 [LinkedIn](https://www.linkedin.com/in/shardulsawant855)  
-🐙 [GitHub](https://github.com/carnifex-cmd)  
-📩 shardul855@gmail.com
-
----
-
-Got an idea, a bug, or just want to nerd out over frontend magic or game physics? Hit me up!
+- [Portfolio](https://personal-website-psi-sepia.vercel.app/)
+- [LinkedIn](https://www.linkedin.com/in/shardulsawant855)
+- [Email](mailto:shardul855@gmail.com)
